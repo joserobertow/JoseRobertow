@@ -31,7 +31,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 
 - **Cloud:** AWS (fundamentos, IAM, STS, S3, boas práticas)
 - **Dados:** Python, Pandas, SQL, Machine Learning, MLflow
-- **Sistemas:** Windows, Linux
+- **Sistemas:** Windows, Linux, macOS
 - **Ferramentas:** Git, GitHub, suporte técnico especializado
 
 ## Projetos em destaque
