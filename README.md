@@ -2,7 +2,7 @@
 
 # José Roberto
 
-**Profissional em formação em Ciência e Tecnologia | Cloud & Data Enthusiast | AWS re/Start | Python | Suporte Técnico Especializado | Windows | Linux | Git e GitHub | Python | Pandas | SQL | Machine Learning | MLflow**
+**Profissional em formação em Ciência e Tecnologia | Cloud & Data Enthusiast | AWS re/Start | Python | Suporte Técnico Especializado | Windows | Linux | MacOS | Git e GitHub | Python | Pandas | SQL | Machine Learning | MLflow**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joserobertow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joserobertow/)
 [![GitHub](https://img.shields.io/badge/GitHub-joserobertow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joserobertow)
