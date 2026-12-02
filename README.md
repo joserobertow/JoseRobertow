@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**joserobertow/JoseRobertow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# José Roberto
 
-Here are some ideas to get you started:
+**Profissional em formação em Ciência e Tecnologia | Cloud & Data Enthusiast | AWS re/Start | Python | Suporte Técnico Especializado | Windows | Linux | Git e GitHub | Python | Pandas | SQL | Machine Learning | MLflow**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joserobertow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joserobertow/)
+[![GitHub](https://img.shields.io/badge/GitHub-joserobertow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joserobertow)
+
+</div>
+
+---
+
+## Sobre mim
+
+Profissional em formação na área de **Ciência e Tecnologia**, com interesse em **Cloud Computing**, **Dados** e **Suporte Técnico**. Em desenvolvimento contínuo por meio de estudos práticos, laboratórios e projetos, com foco em aprender, aplicar e evoluir.
+
+## Certificações / Badges
+
+<p align="left">
+  <a href="https://www.credly.com/" target="_blank" rel="noreferrer">
+    <img src="./assets/aws-restart.png" alt="AWS re/Start Graduate" height="140" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/" target="_blank" rel="noreferrer">
+    <img src="./assets/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" height="140" />
+  </a>
+</p>
+
+## Tecnologias e interesses
+
+- **Cloud:** AWS (fundamentos, IAM, STS, S3, boas práticas)
+- **Dados:** Python, Pandas, SQL, Machine Learning, MLflow
+- **Sistemas:** Windows, Linux
+- **Ferramentas:** Git, GitHub, suporte técnico especializado
+
+## Projetos em destaque
+
+- [**laboratorio-aws-sts**](https://github.com/joserobertow/laboratorio-aws-sts) — Laboratório prático de AWS STS/IAM Roles com credenciais temporárias (atividade de aprendizado da Escola da Nuvem).
+
+---
+
+<div align="center">
+  <sub>Aberto a aprender, colaborar e crescer na área de tecnologia.</sub>
+</div>
