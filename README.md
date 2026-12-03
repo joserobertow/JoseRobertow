@@ -46,6 +46,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-cloudtrail-cloudwatch**](https://github.com/joserobertow/laboratorio-aws-cloudtrail-cloudwatch) — Laboratório prático de AWS CloudTrail e CloudWatch: logging, alarmes de falha de login, SNS e consultas com Logs Insights.
 - [**laboratorio-aws-serverless-sns-sqs-lambda**](https://github.com/joserobertow/laboratorio-aws-serverless-sns-sqs-lambda) — Laboratório prático de arquitetura serverless orientada a eventos com Amazon S3, SNS, SQS e AWS Lambda.
 - [**laboratorio-aws-multi-tier-architecture**](https://github.com/joserobertow/laboratorio-aws-multi-tier-architecture) — Laboratório prático de arquitetura AWS multi-tier com CloudFormation, Aurora, EFS, ALB e Auto Scaling.
+- [**laboratorio-aws-efs-filegator**](https://github.com/joserobertow/laboratorio-aws-efs-filegator) — Laboratório prático de armazenamento compartilhado na AWS com Amazon EFS, EC2, SSM e FileGator.
 ---
 
 <div align="center">
