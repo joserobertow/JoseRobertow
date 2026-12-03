@@ -38,6 +38,8 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 
 - [**laboratorio-aws-budgets**](https://github.com/joserobertow/laboratorio-aws-budgets) — Laboratório prático de AWS Budgets: criação de orçamento com limite de US$ 10 e alerta por e-mail (atividade de aprendizado da Escola da Nuvem).
 - [**laboratorio-aws-sts**](https://github.com/joserobertow/laboratorio-aws-sts) — Laboratório prático de AWS STS/IAM Roles com credenciais temporárias (atividade de aprendizado da Escola da Nuvem).
+- [**laboratorio-aws-s3**](https://github.com/joserobertow/laboratorio-aws-s3) — Laboratório prático de Amazon S3: buckets seguros, versionamento, ciclo de vida, URL pré-assinada e logs de acesso (atividade de aprendizado da Escola da Nuvem).
+
 ---
 
 <div align="center">
