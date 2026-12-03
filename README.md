@@ -7,6 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joserobertow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joserobertow/)
 [![GitHub](https://img.shields.io/badge/GitHub-joserobertow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joserobertow)
 [![Credly](https://img.shields.io/badge/Credly-joserobertow-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/joserobertow/badges/credly)
+[![Facebook](https://img.shields.io/badge/Facebook-joserobertow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/joserobertow)
+[![Instagram](https://img.shields.io/badge/Instagram-jose__robertow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jose_robertow/)
 
 </div>
 
