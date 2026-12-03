@@ -42,6 +42,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-iam**](https://github.com/joserobertow/laboratorio-aws-iam) — Laboratório prático de AWS IAM: usuários, grupos, políticas e teste de permissões no console.
 - [**laboratorio-aws-vpc**](https://github.com/joserobertow/laboratorio-aws-vpc) — Laboratório prático de Amazon VPC: Network ACLs, Security Groups e testes de conectividade entre instâncias EC2.
 - [**laboratorio-aws-kms**](https://github.com/joserobertow/laboratorio-aws-kms) — Laboratório prático de AWS KMS: chaves de criptografia, SSE-KMS no S3, auditoria com CloudTrail e gerenciamento de permissões.
+- [**laboratorio-aws-s3-access-points**](https://github.com/joserobertow/laboratorio-aws-s3-access-points) — Laboratório prático de Amazon S3 Access Points: acesso granular por tags, restrição por VPC e delegação de política de bucket.
 
 ---
 
