@@ -45,7 +45,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-s3-access-points**](https://github.com/joserobertow/laboratorio-aws-s3-access-points) — Laboratório prático de Amazon S3 Access Points: acesso granular por tags, restrição por VPC e delegação de política de bucket.
 - [**laboratorio-aws-cloudtrail-cloudwatch**](https://github.com/joserobertow/laboratorio-aws-cloudtrail-cloudwatch) — Laboratório prático de AWS CloudTrail e CloudWatch: logging, alarmes de falha de login, SNS e consultas com Logs Insights.
 - [**laboratorio-aws-serverless-sns-sqs-lambda**](https://github.com/joserobertow/laboratorio-aws-serverless-sns-sqs-lambda) — Laboratório prático de arquitetura serverless orientada a eventos com Amazon S3, SNS, SQS e AWS Lambda.
-
+- [**laboratorio-aws-multi-tier-architecture**](https://github.com/joserobertow/laboratorio-aws-multi-tier-architecture) — Laboratório prático de arquitetura AWS multi-tier com CloudFormation, Aurora, EFS, ALB e Auto Scaling.
 ---
 
 <div align="center">
