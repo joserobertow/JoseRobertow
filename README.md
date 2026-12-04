@@ -39,7 +39,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 
 ## Projetos em destaque
 
-- [**laboratorio-aws-budgets**](https://github.com/joserobertow/laboratorio-aws-budgets) — Laboratório prático de AWS Budgets: criação de orçamento com limite de US$ 10 e alerta por e-mail (atividade de aprendizado da Escola da Nuvem).
+- [**laboratorio-aws-budgets**](https://github.com/joserobertow/laboratorio-aws-budgets) — Laboratório prático de AWS Budgets: criação de orçamento com limite de US$ 10 e alerta por e-mail.
 - [**laboratorio-aws-sts**](https://github.com/joserobertow/laboratorio-aws-sts) — Laboratório prático de AWS STS/IAM Roles com credenciais temporárias.
 - [**laboratorio-aws-s3**](https://github.com/joserobertow/laboratorio-aws-s3) — Laboratório prático de Amazon S3: buckets seguros, versionamento, ciclo de vida, URL pré-assinada e logs de acesso.
 - [**laboratorio-aws-iam**](https://github.com/joserobertow/laboratorio-aws-iam) — Laboratório prático de AWS IAM: usuários, grupos, políticas e teste de permissões no console.
