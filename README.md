@@ -54,6 +54,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-rds**](https://github.com/joserobertow/laboratorio-aws-rds) — Laboratório prático de Amazon RDS MySQL Multi-AZ, Secrets Manager, rotação de senhas e SSL/TLS.
 - [**laboratorio-aws-redshift**](https://github.com/joserobertow/laboratorio-aws-redshift) — Laboratório prático de Amazon Redshift: cluster, carga de dados do S3 com COPY, consultas SQL e monitoramento de desempenho.
 - [**laboratorio-aws-s3-sns-sqs-notifications**](https://github.com/joserobertow/laboratorio-aws-s3-sns-sqs-notifications) — Laboratório prático de notificações de upload e exclusão no Amazon S3 com SNS e SQS (fan-out para e-mail e fila).
+- [**laboratorio-aws-vpc-peering-troubleshooting**](https://github.com/joserobertow/laboratorio-aws-vpc-peering-troubleshooting) — Laboratório prático de troubleshooting de conectividade entre VPCs com VPC Peering, rotas, security groups, NACLs e Reachability Analyzer.
 
 ---
 
