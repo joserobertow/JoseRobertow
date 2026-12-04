@@ -52,6 +52,8 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-efs-filegator**](https://github.com/joserobertow/laboratorio-aws-efs-filegator) — Laboratório prático de armazenamento compartilhado na AWS com Amazon EFS, EC2, SSM e FileGator.
 - [**laboratorio-aws-auto-scaling-alb**](https://github.com/joserobertow/laboratorio-aws-auto-scaling-alb) — Laboratório prático de AWS Auto Scaling Group, Launch Template e Application Load Balancer.
 - [**laboratorio-aws-rds**](https://github.com/joserobertow/laboratorio-aws-rds) — Laboratório prático de Amazon RDS MySQL Multi-AZ, Secrets Manager, rotação de senhas e SSL/TLS.
+- [**laboratorio-aws-redshift**](https://github.com/joserobertow/laboratorio-aws-redshift) — Laboratório prático de Amazon Redshift: cluster, carga de dados do S3 com COPY, consultas SQL e monitoramento de desempenho.
+
 ---
 
 <div align="center">
