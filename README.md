@@ -68,6 +68,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-route53-dns-routing**](https://github.com/joserobertow/laboratorio-aws-route53-dns-routing) — Laboratório prático de DNS com Amazon Route 53: zona hospedada privada, registros, health checks e roteamento simples. (29/10/2026)
 - [**laboratorio-aws-storage-gateway-s3-file-gateway**](https://github.com/joserobertow/laboratorio-aws-storage-gateway-s3-file-gateway) — Laboratório prático de armazenamento híbrido com AWS Storage Gateway (S3 File Gateway), compartilhamentos NFS/SMB e S3. (29/10/2026)
 - [**laboratorio-aws-aurora-serverless-v2**](https://github.com/joserobertow/laboratorio-aws-aurora-serverless-v2) — Laboratório prático de escalabilidade com Amazon Aurora Serverless v2 (PostgreSQL), carga com pgbench e monitoramento no CloudWatch. (30/10/2026)
+- [**laboratorio-aws-event-driven-api-gateway-eventbridge-lambda**](https://github.com/joserobertow/laboratorio-aws-event-driven-api-gateway-eventbridge-lambda) — Laboratório prático de arquitetura orientada a eventos com Amazon API Gateway, EventBridge e AWS Lambda. (08/10/2026)
 
 ---
 
