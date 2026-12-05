@@ -65,6 +65,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-jogo-memoria-nuvem**](https://github.com/joserobertow/laboratorio-aws-jogo-memoria-nuvem) — Laboratório prático serverless na AWS: jogo da memória com S3, API Gateway, Lambda e DynamoDB. (29/10/2026)
 - [**laboratorio-aws-alb-troubleshooting**](https://github.com/joserobertow/laboratorio-aws-alb-troubleshooting) — Laboratório prático de troubleshooting de site atrás de Application Load Balancer na AWS (listener, SG, target group e HA). (29/10/2026)
 - [**laboratorio-aws-evolution-single-server-serverless**](https://github.com/joserobertow/laboratorio-aws-evolution-single-server-serverless) — Laboratório prático da evolução de um site na AWS: S3 estático, EC2 com LAMP e migração da base para DynamoDB. (29/10/2026)
+- [**laboratorio-aws-route53-dns-routing**](https://github.com/joserobertow/laboratorio-aws-route53-dns-routing) — Laboratório prático de DNS com Amazon Route 53: zona hospedada privada, registros, health checks e roteamento simples. (29/10/2026)
 
 ---
 
