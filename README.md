@@ -57,6 +57,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-vpc-peering-troubleshooting**](https://github.com/joserobertow/laboratorio-aws-vpc-peering-troubleshooting) — Laboratório prático de troubleshooting de conectividade entre VPCs com VPC Peering, rotas, security groups, NACLs e Reachability Analyzer. (15/10/2026)
 - [**laboratorio-aws-cloudformation**](https://github.com/joserobertow/laboratorio-aws-cloudformation) — Laboratório prático de AWS CloudFormation com IaC, pilhas, change sets e evolução para Auto Scaling com ELB. (15/10/2026)
 - [**laboratorio-aws-cloudwatch-monitoring**](https://github.com/joserobertow/laboratorio-aws-cloudwatch-monitoring) — Laboratório prático de monitoramento na AWS com CloudWatch, alarme de CPU em EC2 e notificação por SNS. (20/10/2026)
+- [**laboratorio-aws-efs**](https://github.com/joserobertow/laboratorio-aws-efs) — Laboratório prático de introdução ao Amazon EFS: sistema de arquivos NFS compartilhado para EC2, mount targets e monitoramento. (20/10/2026)
 
 ---
 
