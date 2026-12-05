@@ -63,6 +63,7 @@ Profissional em formação na área de **Ciência e Tecnologia**, com interesse 
 - [**laboratorio-aws-cognito-custom-auth**](https://github.com/joserobertow/laboratorio-aws-cognito-custom-auth) — Laboratório prático de autenticação personalizada com Amazon Cognito User Pool e gatilhos AWS Lambda. (22/10/2026)
 - [**laboratorio-aws-automating-aws-cli**](https://github.com/joserobertow/laboratorio-aws-automating-aws-cli) — Laboratório prático de automação na AWS com Session Manager, AWS CLI, SDK Python, S3, EBS snapshots e CloudWatch. (23/10/2026)
 - [**laboratorio-aws-jogo-memoria-nuvem**](https://github.com/joserobertow/laboratorio-aws-jogo-memoria-nuvem) — Laboratório prático serverless na AWS: jogo da memória com S3, API Gateway, Lambda e DynamoDB. (29/10/2026)
+- [**laboratorio-aws-alb-troubleshooting**](https://github.com/joserobertow/laboratorio-aws-alb-troubleshooting) — Laboratório prático de troubleshooting de site atrás de Application Load Balancer na AWS (listener, SG, target group e HA). (29/10/2026)
 
 ---
 
